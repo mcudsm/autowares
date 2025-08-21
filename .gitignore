@@ -1,0 +1,33 @@
+build/
+install/
+log/
+.vscode
+src/
+*.zip
+# Vim
+*.swp
+*.swo
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# colcon
+build/
+install/
+log/
+/src/
+
+# Python
+*.pyc
+
+# Jetbrains
+.idea/
+
+# rviz Screen Capture
+capture/
+
+# CodeChecker
+.codechecker/
+autoware_data/
+data/
